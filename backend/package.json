@@ -2,9 +2,13 @@
   "name": "campus-placement-backend",
   "version": "1.0.0",
   "main": "server.js",
+  "engines": {
+    "node": ">=14.0.0"
+  },
   "scripts": {
     "start": "node server.js",
-    "dev": "nodemon server.js"
+    "dev": "nodemon server.js",
+    "build": "npm install"
   },
   "dependencies": {
     "bcrypt": "^5.1.0",
